@@ -1,0 +1,1 @@
+This is the discussion pool for CCIP-001. A "Proposal to implement a Counterparty.io inspired protocol on Bitcoin (Cash)" - Author: Julian Smith
